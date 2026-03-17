@@ -38,16 +38,16 @@ This tool reads up to 512 bytes from the start of a file, then walks a table of 
 
 ## Supported File Formats
 
-| Category   | Formats |
+| Category | Formats |
 | --- | --- |
-| Image      | JPEG, PNG, GIF (87a/89a), BMP, TIFF (LE/BE), WebP, ICO |
-| Audio      | MP3 (ID3 / sync), FLAC, WAV, OGG, MIDI, AAC |
-| Video      | MP4, AVI, MKV/WebM, MOV, FLV |
-| Document   | PDF, DOCX/XLSX/PPTX (ZIP-based), DOC (OLE2), RTF, PostScript |
-| Archive    | ZIP, RAR (v4/v5), 7-Zip, Gzip, Bzip2, XZ, TAR, ZSTD |
+| Image | JPEG, PNG, GIF (87a/89a), BMP, TIFF (LE/BE), WebP, ICO |
+| Audio | MP3 (ID3 / sync), FLAC, WAV, OGG, MIDI, AAC |
+| Video | MP4, AVI, MKV/WebM, MOV, FLV |
+| Document | PDF, DOCX/XLSX/PPTX (ZIP-based), DOC (OLE2), RTF, PostScript |
+| Archive | ZIP, RAR (v4/v5), 7-Zip, Gzip, Bzip2, XZ, TAR, ZSTD |
 | Executable | ELF, PE/EXE/DLL (Windows), Mach-O 32-bit, Mach-O 64-bit, Java Class, Python Bytecode, WebAssembly |
-| Database   | SQLite |
-| Font       | TrueType (TTF), OpenType (OTF), WOFF, WOFF2 |
+| Database | SQLite |
+| Font | TrueType (TTF), OpenType (OTF), WOFF, WOFF2 |
 
 ---
 
